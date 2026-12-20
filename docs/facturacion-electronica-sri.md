@@ -113,4 +113,4 @@ Para integrar varias aplicaciones, consulte [el diseño propuesto del servicio c
 
 ## Uso compartido en Imasoft
 
-La propuesta de motor independiente también responde a las necesidades de Odín y del sistema de restaurante. El objetivo es que cada aplicación pueda solicitar la emisión y consultar su resultado mediante el mismo servicio. El contrato de integración y el orden de incorporación están pendientes.
+Mercurio, el motor de facturación electrónica previsto para Imasoft, también responde a las necesidades de Odín y del sistema de restaurante. El objetivo es que cada aplicación pueda solicitar la emisión y consultar su resultado mediante el mismo servicio. El contrato de integración y el orden de incorporación están pendientes.

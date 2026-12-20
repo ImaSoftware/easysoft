@@ -69,4 +69,4 @@ El código heredado de interfaz conserva `Option Strict Off`; los módulos nuevo
 
 ## Facturación electrónica prevista
 
-Restaurante es un consumidor previsto del [servicio compartido de facturación electrónica de Imasoft](../../docs/facturacion-electronica-sri.md). Queda por definir en qué paso de la venta se solicita el comprobante y cómo consulta su estado el personal.
+Restaurante es un consumidor previsto de [Mercurio, el servicio compartido de facturación electrónica de Imasoft](../../docs/facturacion-electronica-sri.md). Queda por definir en qué paso de la venta se solicita el comprobante y cómo consulta su estado el personal.
