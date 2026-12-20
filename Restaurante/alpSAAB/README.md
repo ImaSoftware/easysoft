@@ -66,3 +66,7 @@ Las pruebas de regresión cubren claves, sal, límites de intentos, entradas SQL
 La validación contra la base real y la impresión física requieren el entorno de instalación. No se han restaurado los `.bak`/`.rar`, ejecutado scripts sobre una base existente ni rotado credenciales remotas. La reconstrucción completa de procedimientos y esquema todavía depende de los respaldos disponibles: los scripts SQL de limpieza existentes **no son migraciones de instalación**.
 
 El código heredado de interfaz conserva `Option Strict Off`; los módulos nuevos de datos y seguridad se compilan también con `Option Strict On` en las pruebas. Una conversión completa del código visual y sus hilos requiere validación funcional de las pantallas.
+
+## Facturación electrónica prevista
+
+Restaurante es un consumidor previsto del [servicio compartido de facturación electrónica de Imasoft](../../docs/facturacion-electronica-sri.md). Queda por definir en qué paso de la venta se solicita el comprobante y cómo consulta su estado el personal.
