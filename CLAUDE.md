@@ -1,7 +1,5 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
-
 Repositorio **público**: no incluir datos de clientes, credenciales, respaldos ni certificados.
 
 Reúne varios proyectos independientes. Leer el README del que se va a tocar:
@@ -33,7 +31,6 @@ Las pruebas locales no conectan a las bases ni imprimen. Acceso, reportes y arch
 
 ## Arquitectura del ERP
 
-- `GUI` es el ejecutable; `Negocio` y `Datos`, las capas intermedias; `DLIB`, utilidades y seguridad. `proof` es auxiliar.
 - Una base central guarda empresas, usuarios, permisos y menús; cada empresa tiene su propia base, con la conexión en `empresas.connstring`.
 - Consultas, reportes y menús se definen como datos en SQL, así que parte del comportamiento no está en el código.
 - La conexión raíz viene de `EASYSOFT_ROOT_CONNECTION`. Se exige cifrado y se rechaza `sa`.
